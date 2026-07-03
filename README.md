@@ -1,4 +1,4 @@
-# 🇮🇳 Indian Tour
+#AI Indian Tour
 
 **Indian Tour** is an AI-powered smart tourism platform designed to help users explore India with ease.
 
